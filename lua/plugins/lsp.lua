@@ -228,21 +228,20 @@ return {
     opts = {
       formatters_by_ft = {
         lua = { "stylua" },
+        toml = { "tombi" },
+        java = { "palantir-java-format" },
+        markdown = { "rumdl" },
         sh = { "shfmt" },
         zsh = { "shfmt" },
-        markdown = { "rumdl" },
-        -- javascript = { "prettier" },
-        -- html = { "prettier" },
-        -- go = { "goimports", "gofumpt" },
-        -- rust = { "rustfmt" },
-        -- python = { "ruff_format", "ruff_organize_imports", "ruff_fix" },
-        --[[ html = { "prettierd" },
+        --[[ javascript = { "prettier" },
+        go = { "goimports", "gofumpt" },
+        rust = { "rustfmt" },
+        python = { "ruff_format", "ruff_organize_imports", "ruff_fix" },
+        html = { "prettierd" },
         css = { "prettierd" },
-        json = { "prettierd" }, ]]
-        toml = { "tombi" },
-        --[[ cpp = { "clang-format" },
+        json = { "prettierd" },
+        cpp = { "clang-format" },
         c = { "clang-format" }, ]]
-        java = { "palantir-java-format" },
         ["*"] = {
           "trim_whitespace",
           "squeeze_blanks",
@@ -265,10 +264,10 @@ return {
       end,
       -- Customize formatters
       formatters = {
-        shfmt = {
+        --[[ shfmt = {
           prepend_args = { "-i", "2", "-ci", "-bn" },
         },
-        --[[ clang_format = {
+        clang_format = {
           prepend_args = { "--style=Google" },
         }, ]]
       },
