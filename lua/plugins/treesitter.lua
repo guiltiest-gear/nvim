@@ -26,6 +26,7 @@ return {
         "markdown",
         "markdown_inline",
         "regex",
+        "sql",
         "ssh_config",
         "toml",
         "vim",
