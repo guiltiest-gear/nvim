@@ -325,13 +325,13 @@ return {
   {
     "https://codeberg.org/andyg/leap.nvim.git",
     config = function()
-      local function ft(key_specific_args)
-        require("leap").leap(vim.tbl_deep_extend("keep", key_specific_args, {
+      local function ft(kwargs)
+        require("leap").leap(vim.tbl_deep_extend("keep", kwargs, {
           inputlen = 1,
           inclusive = true,
           opts = {
             labels = "",
-            safe_labels = vim.fn.mode(1):match("o") and "" or nil,
+            safe_labels = vim.fn.mode(1):match("no?") and "" or nil,
           },
         }))
       end
