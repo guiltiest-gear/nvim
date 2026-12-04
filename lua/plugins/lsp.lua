@@ -449,7 +449,6 @@ return {
   -- nvim-dap
   {
     "mfussenegger/nvim-dap",
-    enabled = false,
     dependencies = {
       "nvim-lua/plenary.nvim",
       -- nvim-dap-virtual-text
@@ -513,17 +512,6 @@ return {
           dap.listeners.before.event_exited["dapui_config"] = function()
             dapui.close()
           end
-        end,
-      },
-
-      -- nvim-dap-go
-      { "leoluz/nvim-dap-go", config = true },
-
-      -- nvim-dap-python
-      {
-        "https://codeberg.org/mfussenegger/nvim-dap-python",
-        config = function()
-          require("dap-python").setup("debugpy-adapter")
         end,
       },
     },
