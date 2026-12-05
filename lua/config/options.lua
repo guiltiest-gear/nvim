@@ -135,7 +135,6 @@ opt.sessionoptions = {
   "help",
   "globals",
   "skiprtp",
-  "folds",
   "winpos",
   "resize",
 }
