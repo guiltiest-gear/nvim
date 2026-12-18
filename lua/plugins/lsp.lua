@@ -34,7 +34,7 @@ return {
         "bash-language-server",
         "tombi",
         "rumdl",
-        "jdtls",
+        -- "jdtls",
         -- "basedpyright",
         -- "ty",
         --[[ "html-lsp",
@@ -58,7 +58,7 @@ return {
         "codespell",
         -- "goimports",
         -- Debuggers
-        "java-debug-adapter",
+        -- "java-debug-adapter",
         --[[ "codelldb",
         "bash-debug-adapter",
         "firefox-debug-adapter", ]]
