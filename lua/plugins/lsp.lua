@@ -47,8 +47,8 @@ return {
         -- "markdownlint",
         "selene",
         "shellcheck",
-        "checkstyle",
-        "palantir-java-format",
+        -- "checkstyle",
+        -- "palantir-java-format",
         --[[ "clang-format",
         "cpplint", ]]
         "shfmt",
@@ -230,7 +230,7 @@ return {
       formatters_by_ft = {
         lua = { "stylua" },
         toml = { "tombi" },
-        java = { "palantir-java-format" },
+        -- java = { "palantir-java-format" },
         markdown = { "rumdl" },
         sh = { "shfmt" },
         zsh = { "shfmt" },
@@ -323,7 +323,7 @@ return {
         --[[ cpp = { "clangtidy" },
         c = { "clangtidy" }, ]]
         toml = { "tombi" },
-        java = { "checkstyle" },
+        -- java = { "checkstyle" },
       }
 
       vim.api.nvim_create_autocmd({ "BufWritePost" }, {
